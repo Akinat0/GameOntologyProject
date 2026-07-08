@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Input Devices - gameontology</title>
+<meta content="MediaWiki 1.25.2" name="generator"/>
+<link href="Input_Devices.html" hreflang="x-default" rel="alternate"/>
+<meta content="" name="ResourceLoaderDynamicStyles"/>
+<style>a:lang(ar),a:lang(kk-arab),a:lang(mzn),a:lang(ps),a:lang(ur){text-decoration:none}
+/* cache key: gameontologywikidb:resourceloader:filter:minify-css:7:cdb360eda61329738b16b50f3c2a0a50 */</style>
+<!--[if lt IE 7]><style type="text/css">body{behavior:url("/skins/Vector/csshover.min.htc")}</style><![endif]-->
+<style data-clean-docs="true">
+body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.48; color: #1f2933; background: #fff; }
+#content, .mw-body { max-width: 980px; margin: 0 auto; padding: 24px 20px 48px; }
+a { color: #0b5cad; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { margin-top: 0; }
+table { border-collapse: collapse; }
+</style></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Input_Devices skin-vector action-view">
+<div style="padding:12px;margin:12px 0;background:#fff3cd;border:1px solid #ffeeba;font-family:sans-serif;">
+  This is an archival mirror of the Game Ontology Project. This static copy was reconstructed for research purposes by Abu Makhadi Amir (abu.amir@mail.ru) in July 2026. It is not the official site. The original Game Ontology Project, maintained by José Zagal, was formerly available at <a href="http://www.gameontology.com/">www.gameontology.com</a>.
+</div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<h1 class="firstHeading" id="firstHeading" lang="en">Input Devices</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From gameontology</div>
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en"><p><br/>
+An input device is a control that is (with video games) traditionally a piece of hardware used to gather input from the user. This includes such items as joysticks, joypads, game paddles, fishing controllers, light guns, pushbuttons, pedals, electrosensitive mats, mice, and other devices through which players send messages to the game software.
+</p><p>Input devices differ from input methods in that the devices translate human action (typically motion) into electronic messages which are then accepted and interpreted by the game software. At both levels there is translation going on to enable the user to control or influence the game. Input devices constitute how user input gets translated into electronic signals, input methods the manner in which the game software interprets those electronic messages.
+</p><p>As noted previously, most input devices focus on translating human motion into electronic messages.  Devices like joysticks, game paddles, joypads and pushbuttons are common examples. There are also input devices that focus on audio and visual input. For example, some games use speech recognition interfaces to allow voice commands, such as in Lifeline [Konami, 2004], Seaman [Saito, 2000] or sing-along tone matching like in Karaoke Revolution [Randall, 1993]. Examples of current visual inputs include EyeToy: Play [SCEE Studio Soho, 2003], which uses a video camera to track motion within the camera's field of view and "light gun" games like Duck Hunt [Nintendo, 1985] or Time Crisis [Namco, 1996] which optically sense where the gun is pointing on the game screen. Note that like haptic inputs, data gathered by current visual inputs is largely reflective of player movement. EyeToy games are designed to respond to players' movements within the video frame. Games using a light gun essentially measure where the gun is pointing on the game's screen. In some cases, designers opt to replace the light gun technology with a joystick system that provides the same degree of freedom in its input, such as in Silent Scope [Konami, 1999].
+</p><p>We've chosen to examine input devices as sets of channels and interpretations. That is, the device sends a signal over a channel which is received and interpreted so it can be understood by a game's input methods. In this sense, what we're calling input devices is mostly hardware, but also covers software necessary to making the use of input hardware possible. (The routines that receive the raw input streams from the input hardware and make them useful to a game's input method.) The complexity of such interpretive code varies. In the case of games using speech recognition, very complex software goes about parsing and translating the raw audio stream into words that the game then matches to its set of available commands (typically a flat command menu). For games which use an analog joystick to provide direct control over the player character's representation within the game (like a platformer or first person shooter), there is less complicated software at work, the game interpreting the numeric input from the joystick into walking or running in a specific direction.1
+</p><p>For certain devices, these interpretations may take different of input devices and translate them into similar interpreted signals. This would allow for substituting input devices for one another, such as using a joystick in place of a mouse or vice-versa. The game's input methods then receive the interpreted messages from the joystick or mouse and use those messages to move the player's character, navigate a set of menus, etc.
+</p><p>It's useful to note that input devices are polled by their interpretive software over time, the "poller" checking the device's state at a certain rate (n times per second). This rate can vary according to the needs of the device. For example, haptic devices that offer resistance to simulate physical contact with game objects require a higher sampling rate than haptic outputs that don't provide such specialized feedback.
+</p><p>The current list of input devices below is far from exhaustive, but gives the initial idea for how we're describing input devices.
+</p><p><br/>
+</p>
+<hr/>
+<h4><span class="mw-headline" id="Parent">Parent</span></h4>
+<ul><li><b><a href="Input.html" title="Input">Input</a></b></li></ul>
+<p><br/>
+</p>
+<hr/>
+<h4><span class="mw-headline" id="Children">Children</span></h4>
+<ul><li><a href="Analog_Pushbutton.html" title="Analog Pushbutton">Analog Pushbutton</a></li>
+<li><a href="Digital_Pushbutton.html" title="Digital Pushbutton">Digital Pushbutton</a></li>
+<li><a href="Direction_Pad.html" title="Direction Pad">Direction Pad</a></li>
+<li><a href="Fourway_Joystick.html" title="Fourway Joystick">Fourway Joystick</a></li>
+<li><a href="Lightgun.html" title="Lightgun">Lightgun</a></li>
+<li><a href="Rotary_Paddle_Control.html" title="Rotary Paddle Control">Rotary Paddle Control</a></li>
+<li><a href="Thruster__two-way__Joystick.html" title="Thruster (two-way) Joystick">Thruster (two-way) Joystick</a></li>
+<li><a href="Touch-Sensitive_Screen.html" title="Touch-Sensitive Screen">Touch-Sensitive Screen</a></li>
+<li><a href="Microphone.html" title="Microphone">Microphone</a></li></ul>
+<p><br/>
+</p>
+<hr/>
+<h4><span class="mw-headline" id="References">References</span></h4>
+<p>Konami, developer (1999). Silent Scope. Konami Corporation, arcade edition.
+</p><p>Konami, developer (2004). Lifeline: Voice Action Adventure. Konami Corporation, playstation 2 edition.
+</p><p>Namco, developer (1996). Time Crisis. Namco, arcade edition.
+</p><p>Nintendo, developer (1985). Duck Hunt. Nintendo, nintendo entertainment system edition.
+</p><p>Randall, J. (2003). Karaoke Revolution. Konami of America, Inc., playstation 2 edition.
+</p><p>Saito, Y. (2000). Seaman. Sega, dreamcast edition.
+</p><p>SCEE Studio Soho, developer (2003). EyeToy: Play. Sony Computer Entertainment Europe, playstation 2 edition.
+</p>
+</div>
+<div class="catlinks" id="catlinks"><div class="mw-normal-catlinks" id="mw-normal-catlinks">Categories: <ul><li><a href="Category_Ontology.html" title="Category:Ontology">Ontology</a></li><li><a href="Category_Interface.html" title="Category:Interface">Interface</a></li></ul></div></div>
+</div>
+</div>
+</body>
+</html>

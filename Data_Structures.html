@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>Data Structures - gameontology</title>
+<meta content="MediaWiki 1.25.2" name="generator"/>
+<link href="Data_Structures.html" hreflang="x-default" rel="alternate"/>
+<meta content="" name="ResourceLoaderDynamicStyles"/>
+<style>a:lang(ar),a:lang(kk-arab),a:lang(mzn),a:lang(ps),a:lang(ur){text-decoration:none}
+/* cache key: gameontologywikidb:resourceloader:filter:minify-css:7:cdb360eda61329738b16b50f3c2a0a50 */</style>
+<!--[if lt IE 7]><style type="text/css">body{behavior:url("/skins/Vector/csshover.min.htc")}</style><![endif]-->
+<style data-clean-docs="true">
+body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.48; color: #1f2933; background: #fff; }
+#content, .mw-body { max-width: 980px; margin: 0 auto; padding: 24px 20px 48px; }
+a { color: #0b5cad; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { margin-top: 0; }
+table { border-collapse: collapse; }
+</style></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-Data_Structures skin-vector action-view">
+<div style="padding:12px;margin:12px 0;background:#fff3cd;border:1px solid #ffeeba;font-family:sans-serif;">
+  This is an archival mirror of the Game Ontology Project. This static copy was reconstructed for research purposes by Abu Makhadi Amir (abu.amir@mail.ru) in July 2026. It is not the official site. The original Game Ontology Project, maintained by José Zagal, was formerly available at <a href="http://www.gameontology.com/">www.gameontology.com</a>.
+</div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<h1 class="firstHeading" id="firstHeading" lang="en">Data Structures</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From gameontology</div>
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en"><table class="infobox" style="width: 20em; font-size: 95% border: 1px; float:right">
+<tr style="text-align: center; font-size: smaller; border: 1px;">
+<td style="font-size: smaller; border: 1px solid #aaa;"> <div class="floatnone"><a class="image" href="File_Proposed.png.html" title="Draft"><img alt="Draft" height="91" src="/images/b/bd/Proposed.png" width="131"/></a></div>
+</td></tr>
+<tr style="font-size: larger; background: #cccccc;">
+<th>This is a proposed entry.
+</th></tr>
+<tr>
+<td style="font-size: smaller; border: 1px solid #aaa;">This entry is currently being proposed as a permanent part of the ontology. It should be considered a draft and not really part of the "official" ontology.
+</td></tr></table>
+<p><br/>
+A data structure is the term in computer science used to describe methods of storing and accessing data on a computer. This is important to game design because the nature of a data structure affects the kinds of gameplay we are likely to create. The design of games old and new are affected by the available data structures.
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Examples"><span class="tocnumber">1</span> <span class="toctext">Examples</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Strong_example"><span class="tocnumber">1.1</span> <span class="toctext">Strong example</span></a></li>
+<li class="toclevel-2 tocsection-3"><a href="#Weak_example"><span class="tocnumber">1.2</span> <span class="toctext">Weak example</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-4"><a href="#Relations_with_other_elements_of_the_Ontology"><span class="tocnumber">2</span> <span class="toctext">Relations with other elements of the Ontology</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Parent"><span class="tocnumber">2.1</span> <span class="toctext">Parent</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Children"><span class="tocnumber">2.2</span> <span class="toctext">Children</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-7"><a href="#References"><span class="tocnumber">3</span> <span class="toctext">References</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Examples">Examples</span></h2>
+<h4><span class="mw-headline" id="Strong_example">Strong example</span></h4>
+<p>Early shooting games from Space Invaders to Galaga limit both the number of enemies onscreen, and the player's shots onscreen. This reflects a simple data structure design, where memory is not dynamically allocated to account for arbitrary amounts of enemies or shots; instead, the programmers and designers agreed to limit these values to a constant maximum, easing the programming process. Consequently those early games are about both dodging enemy fire and making quick, accurate shots. Later games, such as 1942 and Gradius, maintain (seemingly) any number of enemies or shots onscreen. The shmup gameplay gradually changed; larger bullet streams formed their own patterns, and in most shmup games from that point onward, the player was usually guaranteed survival by their dodging skill alone, rather than by a mix of both dodging and shooting.
+</p><p>The first "Super Mario Bros." game only allows the player to scroll the screen in one direction; additionally, enemies and objects that are offscreen, with few exceptions, do not exist until the game scrolls onto them. This happens because the game is only storing in memory the data for one screen of gameplay at any given time; to go backwards in the level, or to apply the game's rules to offscreen enemies, would require the game to remember the state of the entire level.
+</p>
+<h4><span class="mw-headline" id="Weak_example">Weak example</span></h4>
+<p>Classic board games like Go and Chess use data structures which are easy both to create physical pieces for, and for humans to understand. They only use a few "types" of game piece, and relatively small board sizes (8x8 in Chess, 19x19 in Go). They are "low resolution" compared to what a computer can simulate.
+</p>
+<h2><span class="mw-headline" id="Relations_with_other_elements_of_the_Ontology">Relations with other elements of the Ontology</span></h2>
+<h4><span class="mw-headline" id="Parent">Parent</span></h4>
+<ul><li>Name of the Parent Category</li></ul>
+<p><br/>
+</p>
+<h4><span class="mw-headline" id="Children">Children</span></h4>
+<ul><li>Name of Children Categories (if any)</li></ul>
+<p><br/>
+</p>
+<h2><span class="mw-headline" id="References">References</span></h2>
+<p>Taito Corporation, 1978, Space Invaders
+</p><p>Namco inc., 1981, Galaga
+</p><p>Capcom Co., ltd., 1984, 1942
+</p><p>Nintendo inc., 1986, Super Mario Bros.
+</p>
+</div>
+<div class="catlinks" id="catlinks"><div class="mw-normal-catlinks" id="mw-normal-catlinks">Category: <ul><li><a href="Category_Proposal.html" title="Category:Proposal">Proposal</a></li></ul></div></div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Game Ontology Entity Hierarchy</title>
+<style>
+:root { color-scheme: light; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1f2933;
+  background: #f6f8fb;
+  line-height: 1.45;
+}
+main {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 32px 20px 56px;
+}
+h1 { margin: 0 0 8px; font-size: 2rem; }
+h2 { margin: 28px 0 10px; font-size: 1.25rem; }
+p { margin: 0 0 20px; color: #52606d; }
+section {
+  border-top: 1px solid #d9e2ec;
+  padding-top: 8px;
+}
+ul { margin: 4px 0 4px 22px; padding: 0; }
+li { margin: 3px 0; }
+a { color: #0b5cad; text-decoration: none; }
+a:hover { text-decoration: underline; }
+.missing > a { color: #8a99a8; }
+.note { color: #7b8794; font-size: .875em; }
+#filter {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 8px 0 8px;
+  padding: 10px 12px;
+  border: 1px solid #bcccdc;
+  border-radius: 6px;
+  font: inherit;
+  background: white;
+}
+.filter-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  align-items: center;
+  margin: 0 0 8px;
+}
+.status-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #334e68;
+  font-size: .95rem;
+  white-space: nowrap;
+}
+.status-filter input { margin: 0; }
+.badge {
+  display: inline-block;
+  margin-left: 5px;
+  padding: 1px 6px 2px;
+  border-radius: 999px;
+  font-size: .72rem;
+  line-height: 1.3;
+  vertical-align: 1px;
+}
+.badge-proposed {
+  color: #5c3d00;
+  background: #fff0b3;
+  border: 1px solid #f7d070;
+}
+.badge-outdated {
+  color: #7c2d12;
+  background: #ffded2;
+  border: 1px solid #f4a58a;
+}
+.count {
+  margin: 0 0 18px;
+  color: #52606d;
+  font-size: .95rem;
+}
+.hidden { display: none; }
+</style>
+</head>
+<body>
+
+<div style="padding:12px;margin:12px 0;background:#fff3cd;border:1px solid #ffeeba;font-family:sans-serif;">
+  This is an archival mirror of the Game Ontology Project. This static copy was reconstructed for research purposes by Abu Makhadi Amir (abu.amir@mail.ru) in July 2026. It is not the official site. The original Game Ontology Project, maintained by José Zagal, was formerly available at <a href="http://www.gameontology.com/">www.gameontology.com</a>.
+</div>
+
+<main>
+<h1>Game Ontology Entity Hierarchy</h1>
+<p>Generated from local docs pages by reading each page's Parent and Children sections. Roots: Rules, Interface, Entity Manipulation, Goals.</p>
+<input id="filter" type="search" placeholder="Filter entities">
+<div class="filter-row" aria-label="Status filters">
+  <label class="status-filter"><input type="checkbox" data-status-filter="active" checked> Active</label>
+  <label class="status-filter"><input type="checkbox" data-status-filter="proposed" checked> Proposed</label>
+  <label class="status-filter"><input type="checkbox" data-status-filter="outdated" checked> Out of date</label>
+</div>
+<div id="entity-count" class="count" aria-live="polite"></div>
+<div id="tree">
+<section><h2>Rules</h2><ul><li data-entity-key="rules" data-proposed="false" data-outdated="false"><a href="Rules.html">Rules</a>
+<ul>
+<li data-entity-key="gameplay rules" data-proposed="false" data-outdated="false"><a href="Gameplay_Rules.html">Gameplay Rules</a>
+<ul>
+<li data-entity-key="cardinality of gameplay" data-proposed="false" data-outdated="false"><a href="Cardinality_of_Gameplay.html">Cardinality of Gameplay</a>
+<ul>
+<li data-entity-key="0-dimension gameplay" data-proposed="false" data-outdated="false"><a href="0-Dimension_Gameplay.html">0-Dimension Gameplay</a></li>
+<li class="status-outdated" data-entity-key="1-dimensional gameplay" data-proposed="false" data-outdated="true"><a href="1-Dimensional_Gameplay.html">1-Dimensional Gameplay</a> <span class="badge badge-outdated">out of date</span></li>
+<li data-entity-key="2-dimensional gameplay" data-proposed="false" data-outdated="false"><a href="2-Dimensional_Gameplay.html">2-Dimensional Gameplay</a></li>
+<li data-entity-key="3-dimensional gameplay" data-proposed="false" data-outdated="false"><a href="3-Dimensional_Gameplay.html">3-Dimensional Gameplay</a></li>
+<li class="status-outdated" data-entity-key="undefined cardinality of gameplay" data-proposed="false" data-outdated="true"><a href="Undefined_Cardinality_of_Gameplay.html">Undefined Cardinality of Gameplay</a> <span class="badge badge-outdated">out of date</span></li>
+</ul>
+</li>
+<li data-entity-key="game ends" data-proposed="false" data-outdated="false"><a href="Game_Ends.html">Game Ends</a>
+<ul>
+<li data-entity-key="evaluation of ending" data-proposed="false" data-outdated="false"><a href="Evaluation_of_Ending.html">Evaluation of Ending</a></li>
+<li data-entity-key="gameworld exhaustion" data-proposed="false" data-outdated="false"><a href="Gameworld_Exhaustion.html">Gameworld Exhaustion</a></li>
+<li data-entity-key="narrative exhaustion" data-proposed="false" data-outdated="false"><a href="Narrative_Exhaustion.html">Narrative Exhaustion</a></li>
+<li data-entity-key="resource exhaustion" data-proposed="false" data-outdated="false"><a href="Resource_Exhaustion.html">Resource Exhaustion</a></li>
+</ul>
+</li>
+<li data-entity-key="lives" data-proposed="false" data-outdated="false"><a href="Lives.html">Lives</a></li>
+<li data-entity-key="multiplayer" data-proposed="false" data-outdated="false"><a href="Multiplayer.html">Multiplayer</a>
+<ul>
+<li class="status-proposed" data-entity-key="cooperative multiplayer" data-proposed="true" data-outdated="false"><a href="Cooperative_Multiplayer.html">Cooperative Multiplayer</a> <span class="badge badge-proposed">proposed</span></li>
+</ul>
+</li>
+<li data-entity-key="no game end" data-proposed="false" data-outdated="false"><a href="No_Game_End.html">No Game End</a></li>
+<li data-entity-key="player manipulable rules" data-proposed="false" data-outdated="false"><a href="Player_Manipulable_Rules.html">Player Manipulable Rules</a>
+<ul>
+<li class="status-proposed" data-entity-key="character customization" data-proposed="true" data-outdated="false"><a href="Character_customization.html">Character customization</a> <span class="badge badge-proposed">proposed</span></li>
+<li data-entity-key="difficulty levels" data-proposed="false" data-outdated="false"><a href="Difficulty_Levels.html">Difficulty Levels</a></li>
+</ul>
+</li>
+<li data-entity-key="randomness" data-proposed="false" data-outdated="false"><a href="Randomness.html">Randomness</a></li>
+<li data-entity-key="segmentation of gameplay" data-proposed="false" data-outdated="false"><a href="Segmentation_of_Gameplay.html">Segmentation of Gameplay</a>
+<ul>
+<li data-entity-key="bonus stage" data-proposed="false" data-outdated="false"><a href="Bonus_Stage.html">Bonus Stage</a></li>
+<li data-entity-key="challenge segmentation" data-proposed="false" data-outdated="false"><a href="Challenge_Segmentation.html">Challenge Segmentation</a>
+<ul>
+<li data-entity-key="bonus stage" data-proposed="false" data-outdated="false"><a href="Bonus_Stage.html">Bonus Stage</a></li>
+<li data-entity-key="boss challenge" data-proposed="false" data-outdated="false"><a href="Boss_Challenge.html">Boss Challenge</a></li>
+<li class="status-outdated" data-entity-key="mission" data-proposed="false" data-outdated="true"><a href="Mission.html">Mission</a> <span class="badge badge-outdated">out of date</span></li>
+<li data-entity-key="puzzle" data-proposed="false" data-outdated="false"><a href="Puzzle.html">Puzzle</a></li>
+<li data-entity-key="wave" data-proposed="false" data-outdated="false"><a href="Wave.html">Wave</a></li>
+</ul>
+</li>
+<li data-entity-key="narrative segmentation" data-proposed="false" data-outdated="false"><a href="Narrative_Segmentation.html">Narrative Segmentation</a></li>
+<li data-entity-key="spatial segmentation" data-proposed="false" data-outdated="false"><a href="Spatial_Segmentation.html">Spatial Segmentation</a>
+<ul>
+<li data-entity-key="level" data-proposed="false" data-outdated="false"><a href="Level.html">Level</a></li>
+<li data-entity-key="spatial checkpoint" data-proposed="false" data-outdated="false"><a href="Spatial_Checkpoint.html">Spatial Checkpoint</a></li>
+</ul>
+</li>
+<li data-entity-key="temporal segmentation" data-proposed="false" data-outdated="false"><a href="Temporal_Segmentation.html">Temporal Segmentation</a>
+<ul>
+<li data-entity-key="temporal coordination" data-proposed="false" data-outdated="false"><a href="Temporal_Coordination.html">Temporal Coordination</a>
+<ul>
+<li data-entity-key="interleaved games" data-proposed="false" data-outdated="false"><a href="Interleaved_Games.html">Interleaved Games</a></li>
+<li class="status-proposed" data-entity-key="rounds" data-proposed="true" data-outdated="false"><a href="Rounds.html">Rounds</a> <span class="badge badge-proposed">proposed</span></li>
+<li data-entity-key="taking turns" data-proposed="false" data-outdated="false"><a href="Taking_Turns.html">Taking Turns</a>
+<ul>
+<li data-entity-key="passing" data-proposed="false" data-outdated="false"><a href="Passing.html">Passing</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-entity-key="temporal resource" data-proposed="false" data-outdated="false"><a href="Temporal_Resource.html">Temporal Resource</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-entity-key="gameworld rules" data-proposed="false" data-outdated="false"><a href="Gameworld_Rules.html">Gameworld Rules</a>
+<ul>
+<li data-entity-key="checkpoint" data-proposed="false" data-outdated="false"><a href="Checkpoint.html">Checkpoint</a></li>
+<li data-entity-key="cropping" data-proposed="false" data-outdated="false"><a href="Cropping.html">Cropping</a></li>
+<li data-entity-key="expiration" data-proposed="false" data-outdated="false"><a href="Expiration.html">Expiration</a></li>
+<li data-entity-key="pseudo-physical rules" data-proposed="false" data-outdated="false"><a href="Pseudo-Physical_Rules.html">Pseudo-Physical Rules</a>
+<ul>
+<li data-entity-key="gravity" data-proposed="false" data-outdated="false"><a href="Gravity.html">Gravity</a></li>
+<li data-entity-key="life support" data-proposed="false" data-outdated="false"><a href="Life_Support.html">Life Support</a></li>
+<li class="status-proposed" data-entity-key="persistent gameworld" data-proposed="true" data-outdated="false"><a href="Persistent_Gameworld.html">Persistent Gameworld</a> <span class="badge badge-proposed">proposed</span></li>
+<li data-entity-key="solidity" data-proposed="false" data-outdated="false"><a href="Solidity.html">Solidity</a></li>
+</ul>
+</li>
+<li data-entity-key="savepoint" data-proposed="false" data-outdated="false"><a href="Savepoint.html">Savepoint</a></li>
+<li class="status-outdated" data-entity-key="spawnpoint" data-proposed="false" data-outdated="true"><a href="Spawnpoint.html">Spawnpoint</a> <span class="badge badge-outdated">out of date</span></li>
+</ul>
+</li>
+<li data-entity-key="rules synergies" data-proposed="false" data-outdated="false"><a href="Rules_Synergies.html">Rules Synergies</a>
+<ul>
+<li data-entity-key="complete information" data-proposed="false" data-outdated="false"><a href="Complete_Information.html">Complete Information</a></li>
+<li data-entity-key="dominant strategy" data-proposed="false" data-outdated="false"><a href="Dominant_Strategy.html">Dominant Strategy</a></li>
+<li data-entity-key="dynamic difficulty adjustment" data-proposed="false" data-outdated="false"><a href="Dynamic_Difficulty_Adjustment.html">Dynamic Difficulty Adjustment</a></li>
+<li data-entity-key="economies of scale" data-proposed="false" data-outdated="false"><a href="Economies_of_Scale.html">Economies of Scale</a></li>
+<li data-entity-key="economies of scope" data-proposed="false" data-outdated="false"><a href="Economies_of_Scope.html">Economies of Scope</a></li>
+<li data-entity-key="incomplete information" data-proposed="false" data-outdated="false"><a href="Incomplete_Information.html">Incomplete Information</a></li>
+<li data-entity-key="intransitive relationships" data-proposed="false" data-outdated="false"><a href="Intransitive_Relationships.html">Intransitive Relationships</a></li>
+<li data-entity-key="transitive relationships" data-proposed="false" data-outdated="false"><a href="Transitive_Relationships.html">Transitive Relationships</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></section><section><h2>Interface</h2><ul><li data-entity-key="interface" data-proposed="false" data-outdated="false"><a href="Interface.html">Interface</a>
+<ul>
+<li data-entity-key="input" data-proposed="false" data-outdated="false"><a href="Input.html">Input</a>
+<ul>
+<li data-entity-key="input devices" data-proposed="false" data-outdated="false"><a href="Input_Devices.html">Input Devices</a>
+<ul>
+<li data-entity-key="analog pushbutton" data-proposed="false" data-outdated="false"><a href="Analog_Pushbutton.html">Analog Pushbutton</a></li>
+<li data-entity-key="digital pushbutton" data-proposed="false" data-outdated="false"><a href="Digital_Pushbutton.html">Digital Pushbutton</a></li>
+<li data-entity-key="direction pad" data-proposed="false" data-outdated="false"><a href="Direction_Pad.html">Direction Pad</a></li>
+<li data-entity-key="fourway joystick" data-proposed="false" data-outdated="false"><a href="Fourway_Joystick.html">Fourway Joystick</a></li>
+<li data-entity-key="lightgun" data-proposed="false" data-outdated="false"><a href="Lightgun.html">Lightgun</a></li>
+<li class="status-proposed" data-entity-key="microphone" data-proposed="true" data-outdated="false"><a href="Microphone.html">Microphone</a> <span class="badge badge-proposed">proposed</span></li>
+<li data-entity-key="rotary paddle control" data-proposed="false" data-outdated="false"><a href="Rotary_Paddle_Control.html">Rotary Paddle Control</a></li>
+<li data-entity-key="thruster (two-way) joystick" data-proposed="false" data-outdated="false"><a href="Thruster__two-way__Joystick.html">Thruster (two-way) Joystick</a></li>
+<li class="status-proposed" data-entity-key="touch-sensitive screen" data-proposed="true" data-outdated="false"><a href="Touch-Sensitive_Screen.html">Touch-Sensitive Screen</a> <span class="badge badge-proposed">proposed</span>
+<ul>
+<li class="status-proposed" data-entity-key="stylus pen" data-proposed="true" data-outdated="false"><a href="Stylus_Pen.html">Stylus Pen</a> <span class="badge badge-proposed">proposed</span></li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-entity-key="input method" data-proposed="false" data-outdated="false"><a href="Input_Method.html">Input Method</a>
+<ul>
+<li data-entity-key="locus of manipulation" data-proposed="false" data-outdated="false"><a href="Locus_of_Manipulation.html">Locus of Manipulation</a>
+<ul>
+<li data-entity-key="multiple entity manipulation" data-proposed="false" data-outdated="false"><a href="Multiple_Entity_Manipulation.html">Multiple Entity Manipulation</a></li>
+<li data-entity-key="single entity manipulation" data-proposed="false" data-outdated="false"><a href="Single_Entity_Manipulation.html">Single Entity Manipulation</a></li>
+</ul>
+</li>
+<li data-entity-key="manipulation method" data-proposed="false" data-outdated="false"><a href="Manipulation_Method.html">Manipulation Method</a>
+<ul>
+<li data-entity-key="direct manipulation" data-proposed="false" data-outdated="false"><a href="Direct_Manipulation.html">Direct Manipulation</a></li>
+<li data-entity-key="indirect manipulation" data-proposed="false" data-outdated="false"><a href="Indirect_Manipulation.html">Indirect Manipulation</a>
+<ul>
+<li data-entity-key="entity programming interface" data-proposed="false" data-outdated="false"><a href="Entity_Programming_Interface.html">Entity Programming Interface</a></li>
+<li data-entity-key="menu interface" data-proposed="false" data-outdated="false"><a href="Menu_Interface.html">Menu Interface</a></li>
+<li data-entity-key="point and click interface" data-proposed="false" data-outdated="false"><a href="Point_and_Clik_Interface.html">Point and Click Interface</a></li>
+<li class="status-proposed" data-entity-key="synchronized button press" data-proposed="true" data-outdated="false"><a href="Synchronized_Button_Press.html">Synchronized Button Press</a> <span class="badge badge-proposed">proposed</span></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-entity-key="presentation" data-proposed="false" data-outdated="false"><a href="Presentation.html">Presentation</a>
+<ul>
+<li class="status-outdated" data-entity-key="cardinality of gameworld" data-proposed="false" data-outdated="true"><a href="Cardinality_Of_Gameworld.html">Cardinality Of Gameworld</a> <span class="badge badge-outdated">out of date</span>
+<ul>
+<li data-entity-key="1-dimensional gameworld" data-proposed="false" data-outdated="false"><a href="1-Dimensional_Gameworld.html">1-Dimensional Gameworld</a></li>
+<li data-entity-key="2-dimensional gameworld" data-proposed="false" data-outdated="false"><a href="2-Dimensional_Gameworld.html">2-Dimensional Gameworld</a></li>
+<li data-entity-key="3-dimensional gameworld" data-proposed="false" data-outdated="false"><a href="3-Dimensional_Gameworld.html">3-Dimensional Gameworld</a></li>
+<li data-entity-key="undefined gameworld cardinality" data-proposed="false" data-outdated="false"><a href="Undefined_Gameworld_Cardinality.html">Undefined Gameworld Cardinality</a></li>
+</ul>
+</li>
+<li data-entity-key="presentation hardware" data-proposed="false" data-outdated="false"><a href="Presentation_Hardware.html">Presentation Hardware</a>
+<ul>
+<li data-entity-key="audio display hardware" data-proposed="false" data-outdated="false"><a href="Audio_Display_Hardware.html">Audio Display Hardware</a></li>
+<li data-entity-key="haptic display" data-proposed="false" data-outdated="false"><a href="Haptic_Display.html">Haptic Display</a>
+<ul>
+<li data-entity-key="closed cycle haptics" data-proposed="false" data-outdated="false"><a href="Closed_Cycle_Haptics.html">Closed Cycle Haptics</a></li>
+<li data-entity-key="open cycle haptics" data-proposed="false" data-outdated="false"><a href="Open_Cycle_Haptics.html">Open Cycle Haptics</a></li>
+</ul>
+</li>
+<li data-entity-key="visual display hardware" data-proposed="false" data-outdated="false"><a href="Visual_Display_Hardware.html">Visual Display Hardware</a>
+<ul>
+<li data-entity-key="video monitor" data-proposed="false" data-outdated="false"><a href="Video_Monitor.html">Video Monitor</a></li>
+<li data-entity-key="vr goggles" data-proposed="false" data-outdated="false"><a href="VR_Goggles.html">VR Goggles</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-entity-key="presentation software" data-proposed="false" data-outdated="false"><a href="Presentation_Software.html">Presentation Software</a>
+<ul>
+<li data-entity-key="feedback" data-proposed="false" data-outdated="false"><a href="Feedback.html">Feedback</a>
+<ul>
+<li data-entity-key="confirmation" data-proposed="false" data-outdated="false"><a href="Confirmation.html">Confirmation</a></li>
+<li data-entity-key="warning" data-proposed="false" data-outdated="false"><a href="Warning.html">Warning</a></li>
+</ul>
+</li>
+<li data-entity-key="point of view" data-proposed="false" data-outdated="false"><a href="Point_Of_View.html">Point Of View</a>
+<ul>
+<li data-entity-key="first-person point of view" data-proposed="false" data-outdated="false"><a href="First-person_Point_of_View.html">First-person Point of View</a></li>
+<li data-entity-key="second-person point of view" data-proposed="false" data-outdated="false"><a href="Second-person_Point_of_View.html">Second-person Point of View</a></li>
+<li data-entity-key="third-person point of view" data-proposed="false" data-outdated="false"><a href="Third-person_Point_of_View.html">Third-person Point of View</a></li>
+</ul>
+</li>
+<li data-entity-key="sensory output" data-proposed="false" data-outdated="false"><a href="Sensory_Output.html">Sensory Output</a>
+<ul>
+<li data-entity-key="aural output" data-proposed="false" data-outdated="false"><a href="Aural_Output.html">Aural Output</a></li>
+<li data-entity-key="tactile output" data-proposed="false" data-outdated="false"><a href="Tactile_Output.html">Tactile Output</a></li>
+<li data-entity-key="visual output" data-proposed="false" data-outdated="false"><a href="Visual_Output.html">Visual Output</a>
+<ul>
+<li data-entity-key="camera-based world view" data-proposed="false" data-outdated="false"><a href="Camera-based_World_View.html">Camera-based World View</a>
+<ul>
+<li data-entity-key="camera binding" data-proposed="false" data-outdated="false"><a href="Camera_Binding.html">Camera Binding</a>
+<ul>
+<li data-entity-key="located camera" data-proposed="false" data-outdated="false"><a href="Located_Camera.html">Located Camera</a></li>
+<li data-entity-key="roaming camera" data-proposed="false" data-outdated="false"><a href="Roaming_Camera.html">Roaming Camera</a></li>
+<li data-entity-key="targeted camera" data-proposed="false" data-outdated="false"><a href="Targeted_Camera.html">Targeted Camera</a></li>
+</ul>
+</li>
+<li data-entity-key="camera dimensions" data-proposed="false" data-outdated="false"><a href="Camera_Dimensions.html">Camera Dimensions</a>
+<ul>
+<li data-entity-key="three dimensional camera motion" data-proposed="false" data-outdated="false"><a href="Three_Dimensional_Camera_Motion.html">Three Dimensional Camera Motion</a></li>
+<li data-entity-key="three dimensional frame" data-proposed="false" data-outdated="false"><a href="Three_Dimensional_Frame.html">Three Dimensional Frame</a></li>
+<li data-entity-key="two dimensional camera motion" data-proposed="false" data-outdated="false"><a href="Two_Dimensional_Camera_Motion.html">Two Dimensional Camera Motion</a></li>
+<li data-entity-key="two dimensional frame" data-proposed="false" data-outdated="false"><a href="Two_Dimensional_Frame.html">Two Dimensional Frame</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-entity-key="head up display" data-proposed="false" data-outdated="false"><a href="Head_Up_Display.html">Head Up Display</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></section><section><h2>Entity Manipulation</h2><ul><li data-entity-key="entity manipulation" data-proposed="false" data-outdated="false"><a href="Entity_Manipulation.html">Entity Manipulation</a>
+<ul>
+<li data-entity-key="compound action" data-proposed="false" data-outdated="false"><a href="Compound_Action.html">Compound Action</a>
+<ul>
+<li data-entity-key="to manage resources" data-proposed="false" data-outdated="false"><a href="To_Manage_Resources.html">To Manage Resources</a></li>
+<li data-entity-key="to shoot" data-proposed="false" data-outdated="false"><a href="To_Shoot.html">To Shoot</a></li>
+<li data-entity-key="to transport" data-proposed="false" data-outdated="false"><a href="To_Transport.html">To Transport</a></li>
+</ul>
+</li>
+<li class="status-proposed" data-entity-key="gravity manipulation" data-proposed="true" data-outdated="false"><a href="Gravity_Manipulation.html">Gravity Manipulation</a> <span class="badge badge-proposed">proposed</span></li>
+<li data-entity-key="to collide" data-proposed="false" data-outdated="false"><a href="To_Collide.html">To Collide</a></li>
+<li data-entity-key="to create" data-proposed="false" data-outdated="false"><a href="To_Create.html">To Create</a>
+<ul>
+<li data-entity-key="to generate" data-proposed="false" data-outdated="false"><a href="To_Generate.html">To Generate</a></li>
+</ul>
+</li>
+<li class="status-proposed" data-entity-key="to customize" data-proposed="true" data-outdated="false"><a href="To_Customize.html">To Customize</a> <span class="badge badge-proposed">proposed</span>
+<ul>
+<li class="status-proposed" data-entity-key="customization via game menu" data-proposed="true" data-outdated="false"><a href="Customization_via_Game_Menu.html">Customization via Game Menu</a> <span class="badge badge-proposed">proposed</span></li>
+<li class="status-proposed" data-entity-key="extra-game customization" data-proposed="true" data-outdated="false"><a href="Extra-game_Customization.html">Extra-game Customization</a> <span class="badge badge-proposed">proposed</span></li>
+<li class="status-proposed" data-entity-key="in-game customization" data-proposed="true" data-outdated="false"><a href="In-game_Customization.html">In-game Customization</a> <span class="badge badge-proposed">proposed</span></li>
+</ul>
+</li>
+<li class="status-proposed" data-entity-key="to manipulate time" data-proposed="true" data-outdated="false"><a href="To_Manipulate_Time.html">To Manipulate Time</a> <span class="badge badge-proposed">proposed</span>
+<ul>
+<li class="status-proposed" data-entity-key="to accelerate time" data-proposed="true" data-outdated="false"><a href="To_Accelerate_Time.html">To Accelerate Time</a> <span class="badge badge-proposed">proposed</span></li>
+<li class="status-proposed" data-entity-key="to decelerate time" data-proposed="true" data-outdated="false"><a href="To_Decelerate_Time.html">To Decelerate Time</a> <span class="badge badge-proposed">proposed</span></li>
+<li class="status-proposed" data-entity-key="to fast forward time" data-proposed="true" data-outdated="false"><a href="To_Fast_Forward_Time.html">To Fast Forward Time</a> <span class="badge badge-proposed">proposed</span>
+<ul>
+<li class="status-proposed" data-entity-key="to skip time" data-proposed="true" data-outdated="false"><a href="To_Skip_Time.html">To Skip Time</a> <span class="badge badge-proposed">proposed</span></li>
+</ul>
+</li>
+<li class="status-proposed" data-entity-key="to localize time" data-proposed="true" data-outdated="false"><a href="To_Localize_Time.html">To Localize Time</a> <span class="badge badge-proposed">proposed</span></li>
+<li class="status-proposed" data-entity-key="to pause time" data-proposed="true" data-outdated="false"><a href="To_Pause_Time.html">To Pause Time</a> <span class="badge badge-proposed">proposed</span>
+<ul>
+<li class="status-proposed" data-entity-key="to pause time with gameworld agency" data-proposed="true" data-outdated="false"><a href="To_Pause_Time_with_Gameworld_Agency.html">To Pause Time with Gameworld Agency</a> <span class="badge badge-proposed">proposed</span></li>
+<li class="status-proposed" data-entity-key="to pause time without gameworld agency" data-proposed="true" data-outdated="false"><a href="To_Pause_Time_without_Gameworld_Agency.html">To Pause Time without Gameworld Agency</a> <span class="badge badge-proposed">proposed</span>
+<ul>
+<li class="status-proposed" data-entity-key="to save" data-proposed="true" data-outdated="false"><a href="To_Save.html">To Save</a> <span class="badge badge-proposed">proposed</span></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="status-proposed" data-entity-key="to rewind time" data-proposed="true" data-outdated="false"><a href="To_Rewind_Time.html">To Rewind Time</a> <span class="badge badge-proposed">proposed</span>
+<ul>
+<li class="status-proposed" data-entity-key="to undo time" data-proposed="true" data-outdated="false"><a href="To_Undo_Time.html">To Undo Time</a> <span class="badge badge-proposed">proposed</span></li>
+</ul>
+</li>
+<li class="status-proposed" data-entity-key="to start time" data-proposed="true" data-outdated="false"><a href="To_Start_Time.html">To Start Time</a> <span class="badge badge-proposed">proposed</span></li>
+</ul>
+</li>
+<li data-entity-key="to move" data-proposed="false" data-outdated="false"><a href="To_Move.html">To Move</a>
+<ul>
+<li data-entity-key="to evade" data-proposed="false" data-outdated="false"><a href="To_Evade.html">To Evade</a></li>
+<li data-entity-key="to teleport" data-proposed="false" data-outdated="false"><a href="To_Teleport.html">To Teleport</a></li>
+<li data-entity-key="to traverse" data-proposed="false" data-outdated="false"><a href="To_Traverse.html">To Traverse</a></li>
+<li data-entity-key="to visit" data-proposed="false" data-outdated="false"><a href="To_Visit.html">To Visit</a></li>
+</ul>
+</li>
+<li data-entity-key="to own" data-proposed="false" data-outdated="false"><a href="To_Own.html">To Own</a>
+<ul>
+<li data-entity-key="to capture" data-proposed="false" data-outdated="false"><a href="To_Capture.html">To Capture</a></li>
+<li data-entity-key="to exchange" data-proposed="false" data-outdated="false"><a href="To_Exchange.html">To Exchange</a>
+<ul>
+<li data-entity-key="to transfer" data-proposed="false" data-outdated="false"><a href="To_Transfer.html">To Transfer</a></li>
+</ul>
+</li>
+<li data-entity-key="to possess" data-proposed="false" data-outdated="false"><a href="To_Possess.html">To Possess</a>
+<ul>
+<li data-entity-key="to collect" data-proposed="false" data-outdated="false"><a href="To_Collect.html">To Collect</a></li>
+<li data-entity-key="to release" data-proposed="false" data-outdated="false"><a href="To_Release.html">To Release</a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li data-entity-key="to remove" data-proposed="false" data-outdated="false"><a href="To_Remove.html">To Remove</a></li>
+<li data-entity-key="to rotate" data-proposed="false" data-outdated="false"><a href="To_Rotate.html">To Rotate</a></li>
+<li data-entity-key="to select" data-proposed="false" data-outdated="false"><a href="To_Select.html">To Select</a>
+<ul>
+<li data-entity-key="to target" data-proposed="false" data-outdated="false"><a href="To_Target.html">To Target</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></section><section><h2>Goals</h2><ul><li data-entity-key="goals" data-proposed="false" data-outdated="false"><a href="Goals.html">Goals</a>
+<ul>
+<li data-entity-key="agent goals" data-proposed="false" data-outdated="false"><a href="Agent_Goals.html">Agent Goals</a></li>
+<li data-entity-key="game goals" data-proposed="false" data-outdated="false"><a href="Game_Goals.html">Game Goals</a>
+<ul>
+<li data-entity-key="optional goals" data-proposed="false" data-outdated="false"><a href="Optional_Goals.html">Optional Goals</a>
+<ul>
+<li data-entity-key="collectables" data-proposed="false" data-outdated="false"><a href="Collectables.html">Collectables</a></li>
+<li data-entity-key="side-quest" data-proposed="false" data-outdated="false"><a href="Side-Quest.html">Side-Quest</a></li>
+</ul>
+</li>
+<li data-entity-key="required goals" data-proposed="false" data-outdated="false"><a href="Required_Goals.html">Required Goals</a></li>
+</ul>
+</li>
+<li data-entity-key="goal metrics" data-proposed="false" data-outdated="false"><a href="Goal_Metrics.html">Goal Metrics</a>
+<ul>
+<li data-entity-key="performance record" data-proposed="false" data-outdated="false"><a href="Performance_Record.html">Performance Record</a></li>
+<li data-entity-key="score" data-proposed="false" data-outdated="false"><a href="Score.html">Score</a></li>
+<li data-entity-key="success level" data-proposed="false" data-outdated="false"><a href="Success_Level.html">Success Level</a></li>
+<li data-entity-key="time" data-proposed="false" data-outdated="false"><a href="Time.html">Time</a></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul></section>
+<section><h2>Unplaced Pages</h2><ul><li class="status-proposed" data-entity-key="data structures" data-proposed="true" data-outdated="false"><a href="Data_Structures.html">Data Structures</a> <span class="badge badge-proposed">proposed</span></li>
+<li data-entity-key="ontology entry format" data-proposed="false" data-outdated="false"><a href="Ontology_Entry_Format.html">Ontology Entry Format</a></li>
+<li data-entity-key="main page" data-proposed="false" data-outdated="false"><a href="Main_Page.html">Main Page</a></li>
+</ul></section>
+</div>
+</main>
+<script>
+const filter = document.getElementById("filter");
+const counter = document.getElementById("entity-count");
+const items = Array.from(document.querySelectorAll("#tree li[data-entity-key]"));
+const statusFilters = Array.from(document.querySelectorAll("[data-status-filter]"));
+const totalKeys = new Set(items.map((item) => item.dataset.entityKey));
+
+function statusMatches(item) {
+  const selected = new Set(
+    statusFilters
+      .filter((control) => control.checked)
+      .map((control) => control.dataset.statusFilter)
+  );
+  const isProposed = item.dataset.proposed === "true";
+  const isOutdated = item.dataset.outdated === "true";
+  const isActive = !isProposed && !isOutdated;
+
+  return (
+    (isActive && selected.has("active")) ||
+    (isProposed && selected.has("proposed")) ||
+    (isOutdated && selected.has("outdated"))
+  );
+}
+
+function updateTree() {
+  const query = filter.value.trim().toLowerCase();
+  const matchingKeys = new Set();
+
+  items.forEach((item) => {
+    const title = item.querySelector(":scope > a").textContent.toLowerCase();
+    const queryMatches = query.length === 0 || title.includes(query);
+    const selfMatches = queryMatches && statusMatches(item);
+    item.dataset.selfMatches = selfMatches ? "true" : "false";
+    if (selfMatches) {
+      matchingKeys.add(item.dataset.entityKey);
+    }
+  });
+
+  items.forEach((item) => {
+    const hasMatchingDescendant = Array.from(item.querySelectorAll("li[data-entity-key]"))
+      .some((child) => child.dataset.selfMatches === "true");
+    const isVisible = item.dataset.selfMatches === "true" || hasMatchingDescendant;
+    item.classList.toggle("hidden", !isVisible);
+  });
+
+  counter.textContent = `Showing ${matchingKeys.size} of ${totalKeys.size} entities`;
+}
+
+filter.addEventListener("input", updateTree);
+statusFilters.forEach((control) => control.addEventListener("change", updateTree));
+updateTree();
+</script>
+</body>
+</html>

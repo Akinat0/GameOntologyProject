@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+
+<html class="client-nojs" dir="ltr" lang="en">
+<head>
+<meta charset="utf-8"/>
+<title>To Traverse - gameontology</title>
+<meta content="MediaWiki 1.25.2" name="generator"/>
+<link href="To_Traverse.html" hreflang="x-default" rel="alternate"/>
+<meta content="" name="ResourceLoaderDynamicStyles"/>
+<style>a:lang(ar),a:lang(kk-arab),a:lang(mzn),a:lang(ps),a:lang(ur){text-decoration:none}
+/* cache key: gameontologywikidb:resourceloader:filter:minify-css:7:cdb360eda61329738b16b50f3c2a0a50 */</style>
+<!--[if lt IE 7]><style type="text/css">body{behavior:url("/skins/Vector/csshover.min.htc")}</style><![endif]-->
+<style data-clean-docs="true">
+body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.48; color: #1f2933; background: #fff; }
+#content, .mw-body { max-width: 980px; margin: 0 auto; padding: 24px 20px 48px; }
+a { color: #0b5cad; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { margin-top: 0; }
+table { border-collapse: collapse; }
+</style></head>
+<body class="mediawiki ltr sitedir-ltr ns-0 ns-subject page-To_Traverse skin-vector action-view">
+<div style="padding:12px;margin:12px 0;background:#fff3cd;border:1px solid #ffeeba;font-family:sans-serif;">
+  This is an archival mirror of the Game Ontology Project. This static copy was reconstructed for research purposes by Abu Makhadi Amir (abu.amir@mail.ru) in July 2026. It is not the official site. The original Game Ontology Project, maintained by José Zagal, was formerly available at <a href="http://www.gameontology.com/">www.gameontology.com</a>.
+</div>
+<div class="mw-body" id="content" role="main">
+<a id="top"></a>
+<h1 class="firstHeading" id="firstHeading" lang="en">To Traverse</h1>
+<div class="mw-body-content" id="bodyContent">
+<div id="siteSub">From gameontology</div>
+<div class="mw-content-ltr" dir="ltr" id="mw-content-text" lang="en"><p>Entities have the ability to change their location. Players can input movement commands in a variety of ways. Often, it is directly mapped onto an input device where there is a one-to-one mapping between the player input and how the player-controlled entity moves. Another common way to input movement is through a point-and-click interface. In such an interface, the player specifies where the entity should traverse towards. The entity uses path-finding techniques to discern the best path to traverse. Entities controlled by an artificial intelligence usually use a similar path-finding technique to move to their location goal.
+</p><p>There are many reasons to change location. Often, the entity may need to change their location in order to reach a location goal. In this case, the new location is the motivation behind the decision to change location. Other times, the previous location may be detrimental to the player, and the goal of leaving a bad location is the motivation behind the decision to move. There are many other reasons to change location, each with a specific goal in mind.
+</p><p>Some entities move without a goal. In these cases, the entities are not making any decisions (and are not agents). Instead, they move because the rules of the world dictate that they move. Most of the time, their movement is highly predictable and patterned, or completely random and erratic. Sometimes, movement may appear random at first, but after careful study (or a look into the code), patterns or intention in the movement will appear.
+</p><p>Agent movement can also be dictated by the game or game world. In many shooters, the player moves along a "rail" through a level. Many times, they have some freedom of movement along the rail. In the game 1942, the player-controlled entity has freedom of movement within the current screen space, but the screen space is constantly moving over a terrain. In Panzer Dragoon Orta, the player's progression through a level is forced along a rail, but the entity can move along two other axes to avoid enemy fire. In other cases, the agent may have complete control over movement until they use a specific ability. For example, an agent may choose to jump, and once airborn, they have no control over the trajectory of the jump. Games can either give an agent complete control over movement, partial control, or no control.
+</p><p><br/>
+</p>
+<div class="toc" id="toc"><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Examples"><span class="tocnumber">1</span> <span class="toctext">Examples</span></a>
+<ul>
+<li class="toclevel-2 tocsection-2"><a href="#Strong_Example"><span class="tocnumber">1.1</span> <span class="toctext">Strong Example</span></a>
+<ul>
+<li class="toclevel-3 tocsection-3"><a href="#Pac-Man"><span class="tocnumber">1.1.1</span> <span class="toctext">Pac-Man</span></a></li>
+<li class="toclevel-3 tocsection-4"><a href="#Space_Invaders"><span class="tocnumber">1.1.2</span> <span class="toctext">Space Invaders</span></a></li>
+<li class="toclevel-3 tocsection-5"><a href="#Diablo"><span class="tocnumber">1.1.3</span> <span class="toctext">Diablo</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-6"><a href="#Parent"><span class="tocnumber">2</span> <span class="toctext">Parent</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#Children"><span class="tocnumber">3</span> <span class="toctext">Children</span></a></li>
+</ul>
+</div>
+<h2><span class="mw-headline" id="Examples">Examples</span></h2>
+<h3><span class="mw-headline" id="Strong_Example">Strong Example</span></h3>
+<h4><span class="mw-headline" id="Pac-Man">Pac-Man</span></h4>
+<p>In Pac-man, the player controls the movement of Pac-man by point the joystick in the direction he wants him to go. Pac-man will continue to move in that direction until he collides with another entity, or until the player changes the direction.
+</p>
+<h4><span class="mw-headline" id="Space_Invaders">Space Invaders</span></h4>
+<p>In Space Invaders, the aliens move along a predetermined path. They continue to move on this path until they are removed.
+</p>
+<h4><span class="mw-headline" id="Diablo">Diablo</span></h4>
+<p>In Diablo, players use a mouse cursor to point-and-click on a location to which they wish their player-controlled entity to move. The game uses path-finding techniques to automatically move the player-controlled entity to that location.
+</p><p><br/>
+</p>
+<hr/>
+<h2><span class="mw-headline" id="Parent">Parent</span></h2>
+<ul><li><a href="To_Move.html" title="To Move">To Move</a></li></ul>
+<p><br/>
+</p>
+<hr/>
+<h2><span class="mw-headline" id="Children">Children</span></h2>
+<p>None
+</p>
+</div>
+<div class="catlinks" id="catlinks"><div class="mw-normal-catlinks" id="mw-normal-catlinks">Categories: <ul><li><a href="Category_Ontology.html" title="Category:Ontology">Ontology</a></li><li><a href="Category_Entity_Manipulation.html" title="Category:Entity Manipulation">Entity Manipulation</a></li></ul></div></div>
+</div>
+</div>
+</body>
+</html>

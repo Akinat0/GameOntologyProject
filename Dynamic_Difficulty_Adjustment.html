@@ -1,0 +1,105 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<html dir="ltr" lang="en" xml:lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head><meta charset="utf-8"/>
+<meta content="text/html; charset=utf-8" http-equiv="Content-Type"/>
+<meta content="Dynamic Difficulty Adjustment,Rules Synergies" name="keywords"/>
+<title>Dynamic Difficulty Adjustment - Gameontology</title>
+<style media="screen, projection" type="text/css">/*<![CDATA[*/
+			@import "/skins/common/shared.css?97";
+			@import "/skins/monobook/main.css?97";
+		/*]]>*/</style>
+<!--[if lt IE 5.5000]><style type="text/css">@import "/skins/monobook/IE50Fixes.css?97";</style><![endif]-->
+<!--[if IE 5.5000]><style type="text/css">@import "/skins/monobook/IE55Fixes.css?97";</style><![endif]-->
+<!--[if IE 6]><style type="text/css">@import "/skins/monobook/IE60Fixes.css?97";</style><![endif]-->
+<!--[if IE 7]><style type="text/css">@import "/skins/monobook/IE70Fixes.css?97";</style><![endif]-->
+<!--[if lt IE 7]><script type="text/javascript" src="/skins/common/IEFixes.js?97"></script>
+		<meta http-equiv="imagetoolbar" content="no" /><![endif]-->
+<style type="text/css">/*<![CDATA[*/
+@import "/index.php?title=MediaWiki:Common.css&usemsgcache=yes&action=raw&ctype=text/css&smaxage=18000";
+@import "/index.php?title=MediaWiki:Monobook.css&usemsgcache=yes&action=raw&ctype=text/css&smaxage=18000";
+@import "/index.php?title=-&action=raw&gen=css&maxage=18000&useskin=monobook";
+/*]]>*/</style>
+<!-- Head Scripts -->
+<style data-clean-docs="true">
+body { margin: 0; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; line-height: 1.48; color: #1f2933; background: #fff; }
+#content, .mw-body { max-width: 980px; margin: 0 auto; padding: 24px 20px 48px; }
+a { color: #0b5cad; text-decoration: none; }
+a:hover { text-decoration: underline; }
+h1 { margin-top: 0; }
+table { border-collapse: collapse; }
+</style></head>
+<body class="mediawiki ns-0 ltr page-Dynamic_Difficulty_Adjustment">
+<div style="padding:12px;margin:12px 0;background:#fff3cd;border:1px solid #ffeeba;font-family:sans-serif;">
+  This is an archival mirror of the Game Ontology Project. This static copy was reconstructed for research purposes by Abu Makhadi Amir (abu.amir@mail.ru) in July 2026. It is not the official site. The original Game Ontology Project, maintained by José Zagal, was formerly available at <a href="http://www.gameontology.com/">www.gameontology.com</a>.
+</div>
+<div id="globalWrapper">
+<div id="column-content">
+<div id="content">
+<a id="top" name="top"></a>
+<h1 class="firstHeading">Dynamic Difficulty Adjustment</h1>
+<div id="bodyContent">
+<h3 id="siteSub">From Gameontology</h3>
+<!-- start content -->
+<p>In a game with dynamic difficulty adjustment, the level of difficulty (or challenge) the the player faces is modified during the gameplay experience depending on the players personal ability. If the players abilities are very high, the game will become increasingly harder, or easier if the players abilities are not very high. DDA can be technically resolved in many different ways, in particular since the definition of success varies from game to game. This concept is also known as <i>Adaptive Difficulty</i>.
+</p><p>Existence of this DDA implies that there is some way of keeping track of the degree of success a player is having with a game. These can be multivariate and include parameters such as time taken to complete a level, number of lives lost, etc. The difficulty can be adjusted by modifying things such as making enemy entities more/less impervious to damage, adjusting the damage inflicted by weapons, altering the sequence/number of game levels, providing additional feedback to alert the player, etc.
+</p><p>In game design terms, dynamic difficulty is useful in ensuring that each player has a game-playing experience that is tailored to his or her skills and abilities. This is often referred to as the sweet spot where a game is neither too easy so as to be boring or too hard so as to be frustrating.
+</p><p>In some games, particularly racing games, dynamic difficulty adjustment is used to keep things competitive. If the player falls too far behind, the AI-controlled cars will often slow down noticeable to allow the player a chance to catch up. If the player is too far ahead, AI cars will sometimes "teleport" forward. In the context of racing games, dynamic difficulty adjustment is often referred to as <i>rubber-banding</i>, because the idea is that the group of vehicles racing should stay pretty close together. Any car that deviates from that, "stretches" the rubber-band, and is either "forced" back, or the other vehicles speed forward.
+</p><p>Dynamic difficulty adjustment does not refer to the learning process a player might go through wherein he becomes better at playing a game. In this case, the difficulty of a game has changed with respect to the player, but the game itself remains the same.
+</p>
+<hr/>
+<table class="toc" id="toc" summary="Contents"><tr><td><div id="toctitle"><h2>Contents</h2></div>
+<ul>
+<li class="toclevel-1"><a href="#Examples"><span class="tocnumber">1</span> <span class="toctext">Examples</span></a>
+<ul>
+<li class="toclevel-2"><a href="#Strong_Example"><span class="tocnumber">1.1</span> <span class="toctext">Strong Example</span></a>
+<ul>
+<li class="toclevel-3"><a href="#Max_Payne"><span class="tocnumber">1.1.1</span> <span class="toctext">Max Payne</span></a></li>
+</ul>
+</li>
+<li class="toclevel-2"><a href="#Weak_Examples"><span class="tocnumber">1.2</span> <span class="toctext">Weak Examples</span></a>
+<ul>
+<li class="toclevel-3"><a href="#Crash_Bandicoot"><span class="tocnumber">1.2.1</span> <span class="toctext">Crash Bandicoot</span></a></li>
+<li class="toclevel-3"><a href="#Crimson_Skies_.28PC.29"><span class="tocnumber">1.2.2</span> <span class="toctext">Crimson Skies (PC)</span></a></li>
+<li class="toclevel-3"><a href="#Final_Fantasy_Tactics"><span class="tocnumber">1.2.3</span> <span class="toctext">Final Fantasy Tactics</span></a></li>
+</ul>
+</li>
+</ul>
+</li>
+<li class="toclevel-1"><a href="#Parent"><span class="tocnumber">2</span> <span class="toctext">Parent</span></a></li>
+<li class="toclevel-1"><a href="#Children"><span class="tocnumber">3</span> <span class="toctext">Children</span></a></li>
+</ul>
+</td></tr></table>
+<a name="Examples"></a><h2> <span class="mw-headline">Examples</span></h2>
+<a name="Strong_Example"></a><h3> <span class="mw-headline">Strong Example</span></h3>
+<a name="Max_Payne"></a><h4> <span class="mw-headline">Max Payne</span></h4>
+<p>In the first person shooter Max Payne, a system was implemented that explicitly measured the degree of success a player was having with the game. Amongst other things, it automatically adjusts the strength of the enemies and the amount of auto-aim assistance based on the players performance. The adjustment of the difficulty is transparent to the player.\
+</p><p><br/>
+</p><p><br/>
+</p>
+<a name="Weak_Examples"></a><h3> <span class="mw-headline">Weak Examples</span></h3>
+<a name="Crash_Bandicoot"></a><h4> <span class="mw-headline">Crash Bandicoot</span></h4>
+<p>In Crash Bandicoot a player is awarded by the sudden appearance of Tiki masks if the player fails to clear a certain section too many times in a row. A Tiki mask is basically a shield that allows the player to take damage (once) without losing a chance. This is considered a weak example because the help the player received is extremely overt as well as applying only to certain specific challenges the player may be facing. This would be in opposition of facing a general change in the amount of challenge.
+</p>
+<a name="Crimson_Skies_.28PC.29"></a><h4> <span class="mw-headline">Crimson Skies (PC)</span></h4>
+<p>In Crimson Skies (PC), players are given the option to skip a mission after three failed attempts. This is a weak example because the difficulty of the game is not adjusted, but in the overall context of the game the player is allowed to proceed as if a certain challenge had been met.
+</p><p><br/>
+</p>
+<a name="Final_Fantasy_Tactics"></a><h4> <span class="mw-headline">Final Fantasy Tactics</span></h4>
+<p>In Final Fantasy Tactics, a player earns experience points from attacking/killing enemies and successively levels.  In accordance with the player's level, the enemy monsters also level to compensate despite whether you are in the first area of the game or the last area of the game.  This is a weak example because this kind of level adjustment has absolutely no relationship to the player's skill level; instead it is a gauge to ensure the game is always challenging regardless of whether it is too difficult or not.
+</p>
+<hr/>
+<a name="Parent"></a><h2> <span class="mw-headline">Parent</span></h2>
+<ul><li><a href="Rules_Synergies.html" title="Rules Synergies">Rules Synergies</a>
+</li></ul>
+<hr/>
+<a name="Children"></a><h2> <span class="mw-headline">Children</span></h2>
+<p>None
+</p>
+<div id="catlinks"><p class="catlinks">Categories: <span dir="ltr"><a href="Category_Ontology.html" title="Category:Ontology">Ontology</a></span> | <span dir="ltr"><a href="Category_Rules.html" title="Category:Rules">Rules</a></span></p></div> <!-- end content -->
+</div>
+</div>
+</div>
+<!-- end of the left (by default at least) column -->
+</div>
+</body></html>
